@@ -206,8 +206,17 @@ export default function PublicLayout() {
             </ul>
           </div>
         </div>
-        <div className="border-t border-slate-800 py-5 text-center text-xs text-slate-500">
-          © {new Date().getFullYear()} GasFlow ERP. All rights reserved. Demonstration platform.
+        <div className="border-t border-slate-800 py-5 text-center text-xs text-slate-400">
+          © {new Date().getFullYear()} GasFlow ERP. Powered by{' '}
+          <a
+            href="https://briskodetechnology.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-white font-semibold hover:text-[#D71920] underline underline-offset-2 transition-colors"
+          >
+            Briskode Technology
+          </a>
+          .
         </div>
       </footer>
 
